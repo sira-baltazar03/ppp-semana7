@@ -1,0 +1,9 @@
+{
+  "tipo": "Convivencia",
+  "descripcion": "Fuerte discusion y disturbio en la cuadra 3"
+}
+
+{
+  "tipo": "Sanitaria",
+  "descripcion": "Acumulación de residuos peligrosos en la via"
+}
